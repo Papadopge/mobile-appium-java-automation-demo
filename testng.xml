@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile QA Portfolio Suite" parallel="false">
+  <test name="Android Appium Tests">
+    <classes>
+      <class name="tests.LoginTests"/>
+      <class name="tests.ShoppingFlowTests"/>
+    </classes>
+  </test>
+</suite>
